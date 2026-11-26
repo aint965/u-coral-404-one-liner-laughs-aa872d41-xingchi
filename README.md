@@ -1,4 +1,4 @@
-# One-Liner Laughs — The 404 Band
+# One-Liner Laughs — The Disappointed Plants
 
 [![make.fun](https://make.fun/badge/u-coral-404-one-liner-laughs-aa872d41.svg)](https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41)
 [![Rank](https://make.fun/badge/u-coral-404-one-liner-laughs-aa872d41/aint965/u-coral-404-one-liner-laughs-aa872d41-xingchi/rank.svg)](https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41)
@@ -8,11 +8,11 @@ Entry for the [One-Liner Laughs](https://make.fun/bounty/u-coral-404-one-liner-l
 
 ## The joke
 
-> I started a band called 404 — we never show up, but everyone keeps searching for us.
+> I replaced my dead plants with plastic ones — now even the fake ones look disappointed in me.
 
 ## Design
 
-The line is built as a classic one-liner: a plain setup ("I started a band called 404") and a payoff that lands on the double meaning of *404* — the band never shows up, yet everyone is still searching for it, exactly like a missing web page. It is fully original, tight at 84 characters, and needs no explanation to land.
+The line is built as a classic one-liner: a plain setup ("I replaced my dead plants with plastic ones") and a payoff that flips the expectation — the fake plants, which cannot die, are *still* disappointed in the speaker. The twist lands on the last words, the angle is fresh (the judgment comes from the indestructible replacements, not the dead plants), and it stays tight at 93 characters with nothing to explain.
 
 ## How it works
 

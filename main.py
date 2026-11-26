@@ -10,7 +10,7 @@ every run. Standard library only, no network.
 import os
 from pathlib import Path
 
-JOKE = "I started a band called 404 \u2014 we never show up, but everyone keeps searching for us."
+JOKE = "I replaced my dead plants with plastic ones \u2014 now even the fake ones look disappointed in me."
 
 
 def main() -> None:
